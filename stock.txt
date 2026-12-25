@@ -1,7 +1,7 @@
 STOCK AVAILABLE
 State Express Industries
 Closing stock Thursday 24/12/26
-Updated 25/12/26 17:59
+Updated 25/12/26 18:00
 
 GSM  Size                    Boxes
 ----------------------------------
@@ -31,5 +31,5 @@ GSM  Size                    Boxes
 PACKING SUPPLIES
 Packing boxes ................ 921
   Reorder now, 60% left, lasts about 13 days, till 06/01
-BOPP film ............... 106.8 kg
-  Reorder now, 94% left, lasts about 13 days, till 06/01
+BOPP film ................. 114 kg
+  Reorder now, 100% left, lasts about 14 days, till 08/01
