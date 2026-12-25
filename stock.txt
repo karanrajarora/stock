@@ -1,7 +1,7 @@
 STOCK AVAILABLE
 State Express Industries
 Closing stock Thursday 24/12/26
-Updated 25/12/26 19:16
+Updated 25/12/26 19:58
 
 GSM  Size                    Boxes
 ----------------------------------
@@ -23,7 +23,7 @@ GSM  Size                    Boxes
 300  10 mm x 10 in White ....... 6
 
 300  12 mm White .............. 33
-360  12 mm x 10 in Mix ......... 6
+360  12 mm x 10 in White ....... 6
 ----------------------------------
      Total ................... 307
 
