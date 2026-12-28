@@ -1,17 +1,17 @@
 STOCK AVAILABLE
 State Express Industries
-Closing stock Saturday 26/12/26
-Updated 27/12/26 09:20
+Closing stock Sunday 27/12/26
+Updated 28/12/26 09:04
 
 GSM  Size                    Boxes
 ----------------------------------
-240  6 mm Mix ................. 11
+240  6 mm Mix ................. 19
 240  6 mm White ................ 3
 
-240  8 mm Mix ................. 45
+240  8 mm Mix ................. 84
 240  8 mm White ............... 15
 240  8 mm Black ................ 6
-240  8 mm White (wrapped) ..... 11
+240  8 mm White (wrapped) ..... 19
 270  8 mm White (wrapped) ..... 28
 270  8 mm x 10 in Mix ......... 11
 270  8 mm x 10 in White ........ 2
@@ -23,10 +23,10 @@ GSM  Size                    Boxes
 300  12 mm White .............. 31
 360  12 mm x 10 in White ...... 29
 ----------------------------------
-     Total ................... 208
+     Total ................... 263
 
 PACKING SUPPLIES
-Packing boxes ................ 804
-  Reorder now, 52% left, lasts about 12 days, till 06/01
-BOPP film ................. 100 kg
-  Reorder now, 88% left, lasts about 14 days, till 08/01
+Packing boxes ................ 749
+  Reorder now, 49% left, lasts about 11 days, till 06/01
+BOPP film ................ 92.9 kg
+  Reorder now, 81% left, lasts about 12 days, till 07/01
